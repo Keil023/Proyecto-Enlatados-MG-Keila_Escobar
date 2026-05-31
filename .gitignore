@@ -1,0 +1,47 @@
+```text
+    target/
+    .idea/
+    *.class
+    *.log
+    .DS_Store# ─── Maven ────────────────────────────────────────────────────────────────────
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# ─── IntelliJ IDEA ────────────────────────────────────────────────────────────
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# ─── Eclipse ──────────────────────────────────────────────────────────────────
+.classpath
+.project
+.settings/
+bin/
+
+# ─── VS Code ──────────────────────────────────────────────────────────────────
+.vscode/
+
+# ─── Vaadin / Node ────────────────────────────────────────────────────────────
+frontend/generated/
+frontend/index.html
+node_modules/
+package-lock.json
+webpack.config.js
+pnpm-lock.yaml
+
+# ─── Logs y reportes de pruebas ───────────────────────────────────────────────
+*.log
+log_pruebas.txt
+reportes_visuales/
+
+# ─── Archivos de entorno y sistema ────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.swp
